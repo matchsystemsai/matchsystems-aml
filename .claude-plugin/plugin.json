@@ -1,0 +1,14 @@
+{
+  "name": "matchsystems-aml",
+  "displayName": "MatchSystems AML",
+  "version": "0.1.0",
+  "description": "Check a crypto wallet address or transaction for AML risk on Bitcoin, Ethereum, and Tron, then explain the score against the recommended category limits.",
+  "author": {
+    "name": "Match Systems",
+    "url": "https://matchsystems.com"
+  },
+  "homepage": "https://matchsystems.com",
+  "privacyPolicyUrl": "https://matchsystems.com/privacy-policy",
+  "license": "LicenseRef-MatchSystems-Plugin",
+  "keywords": ["aml", "blockchain", "risk", "compliance", "crypto"]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "matchsystems",
+  "description": "Match Systems plugins for AML checks of crypto wallet addresses and transactions.",
+  "owner": {
+    "name": "Match Systems",
+    "url": "https://matchsystems.com"
+  },
+  "plugins": [
+    {
+      "name": "matchsystems-aml",
+      "source": "./",
+      "description": "Check a crypto wallet address or transaction for AML risk on Bitcoin, Ethereum, and Tron."
+    }
+  ]
+}
